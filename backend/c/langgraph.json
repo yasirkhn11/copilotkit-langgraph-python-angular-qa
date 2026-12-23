@@ -1,0 +1,20 @@
+{
+  "python_version": "3.12",
+  "dockerfile_lines": [],
+  "dependencies": ["."],
+  "package_manager": "uv",
+  "graphs": {
+    "shared_state_read_write": "./shared_state_read_write.py:graph",
+    "shared_state_streaming": "./shared_state_streaming.py:graph",
+    "readonly_state_agent_context": "./readonly_state_agent_context.py:graph",
+    "hitl_in_chat": "./hitl_in_chat_agent.py:graph",
+    "interrupt_agent": "./interrupt_agent.py:graph",
+    "governed_actions": "./governed_actions.py:graph",
+    "frontend_tools_c": "./frontend_tools.py:graph",
+    "app_context": "./app_context.py:graph",
+    "app_context_prebuilt": "./app_context_prebuilt.py:graph",
+    "guardrails": "./guardrails_agent.py:graph",
+    "subagents": "./subagents.py:graph"
+  },
+  "env": ".env"
+}

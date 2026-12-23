@@ -1,0 +1,23 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Doc (quickstart): uv add langgraph langchain-openai langchain-core python-dotenv
+# Doc (quickstart, FastAPI tab): uv add ag-ui-langgraph fastapi uvicorn copilotkit
+dependencies = [
+    "langgraph",
+    "langchain-openai",
+    "langchain-core",
+    "python-dotenv",
+    "ag-ui-langgraph",
+    "fastapi",
+    "uvicorn",
+    "copilotkit",
+    # ADDED: the LangGraph API server (`langgraph dev`) that the guide pages' LangGraphAgent
+    # (deploymentUrl + graphId) connects to; the page never names the Python CLI install.
+    "langgraph-cli[inmem]",
+    # ADDED: `from langchain.agents import create_agent` (guide agents); not in the quickstart install line.
+    "langchain>=1",
+    # ADDED: the Reasoning pages' reasoning_agent.py imports deepagents; no page says to install it.
+    "deepagents",
+]
